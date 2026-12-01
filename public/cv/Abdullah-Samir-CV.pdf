@@ -1,0 +1,91 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1878 >>
+stream
+BT
+/F2 20 Tf
+1 0 0 1 54 740 Tm
+(ABDULLAH SAMIR) Tj
+/F1 12 Tf
+1 0 0 1 54 718 Tm
+(Junior Front-End Developer | Cairo, Egypt) Tj
+/F1 10 Tf
+1 0 0 1 54 700 Tm
+(LinkedIn: linkedin.com/in/abdullah-samir-ahmed | GitHub: github.com/abdullahsamirkonji-cloud) Tj
+/F2 13 Tf
+1 0 0 1 54 668 Tm
+(SUMMARY) Tj
+/F1 10.5 Tf
+1 0 0 1 54 650 Tm
+(Junior Front-End Developer passionate about building modern, responsive, and user-friendly) Tj
+/F1 10.5 Tf
+1 0 0 1 54 635 Tm
+(web applications using React, Next.js, TypeScript, and modern frontend technologies.) Tj
+/F2 13 Tf
+1 0 0 1 54 603 Tm
+(EDUCATION) Tj
+/F1 10.5 Tf
+1 0 0 1 54 585 Tm
+(Bachelor of Business Information Systems \(BIS\) - Modern Academy \(Graduated: May 2025\)) Tj
+/F2 13 Tf
+1 0 0 1 54 553 Tm
+(TECHNICAL SKILLS) Tj
+/F1 10.5 Tf
+1 0 0 1 54 535 Tm
+(Frontend: HTML5, CSS3, JavaScript \(ES6+\), TypeScript, React.js, Next.js, Tailwind CSS, Bootstrap 5, Sass) Tj
+/F1 10.5 Tf
+1 0 0 1 54 519 Tm
+(Tools & State: Git, GitHub, VS Code, Redux Toolkit, React Context API, TanStack Query, REST APIs) Tj
+/F2 13 Tf
+1 0 0 1 54 487 Tm
+(SELECTED PROJECTS) Tj
+/F2 10.5 Tf
+1 0 0 1 54 468 Tm
+(1. ShopZone - E-Commerce Store \(Next.js, React, TypeScript, Tailwind CSS, NextAuth, TanStack Query\)) Tj
+/F1 10 Tf
+1 0 0 1 54 452 Tm
+(   Modern e-commerce app with authentication, product browsing, cart, wishlist, checkout, and orders.) Tj
+/F2 10.5 Tf
+1 0 0 1 54 428 Tm
+(2. Social Media Application \(React, TypeScript, Tailwind CSS, React Router, TanStack Query, REST APIs\)) Tj
+/F1 10 Tf
+1 0 0 1 54 412 Tm
+(   Social platform featuring authentication, protected routes, posts, comments, and API integration.) Tj
+/F2 10.5 Tf
+1 0 0 1 54 388 Tm
+(3. Adasa - Photography Blog \(React, TypeScript, Vite, Tailwind CSS, shadcn/ui\)) Tj
+/F1 10 Tf
+1 0 0 1 54 372 Tm
+(   Modern Arabic photography blog featuring a responsive design, blog listings, and article pages.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002181 00000 n 
+0000002251 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2326
+%%EOF
