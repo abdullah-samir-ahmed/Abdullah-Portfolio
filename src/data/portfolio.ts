@@ -44,8 +44,8 @@ export const PERSONAL_INFO = {
   title: "Junior Front-End Developer",
   location: "Cairo, Egypt",
   photo: "/images/cover.PNG",
-  cvPath: "/cv/Abdullah-Samir-CV.pdf",
-  cvFileName: "Abdullah-Samir-CV.pdf",
+  cvPath: "/cv/Abdullah-Samir-Ahmed-Salem.pdf",
+  cvFileName: "Abdullah Samir Ahmed Salem.pdf",
   heroIntro:
     "I'm a Junior Front-End Developer passionate about building modern, responsive, and user-friendly web applications using React, Next.js, and modern frontend technologies.",
   education: {
